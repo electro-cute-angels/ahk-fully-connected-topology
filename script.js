@@ -327,7 +327,7 @@ function startPlayback(){
   playState.loopEnd   = loopEnd;
   playState.startOffset = loopStart;
   playState.startTimeAC = AC.currentTime;
-  source.start();
+  source.start(0, loopStart);
 
   playState.playing = true;
   playBtn.textContent = '⏸ Restart';
